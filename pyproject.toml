@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "summarizer-ai-mcp"
-version = "1.0.11"
+version = "1.0.12"
 readme = "README.md"
 description = "MCP server for summarizer ai. Features summarize text, extract key points, generate abstract. From MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,4 +25,5 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
+summarizer-ai-mcp = "server:main"
 summarizer_ai_mcp = "server:main"
